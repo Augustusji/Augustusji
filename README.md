@@ -15,3 +15,11 @@ I designed the comparison and interpreted the results. Codex assisted with data 
 [Read the case study](https://augustusji.github.io/table-tennis-rankings/) · [Explore the figures](https://augustusji.github.io/table-tennis-rankings/#figures) · [Download aggregate workbooks and Python scripts](https://augustusji.github.io/table-tennis-rankings/#downloads)
 
 The public verifier rebuilds the summary and corrected Figure 12 from four aggregate workbooks. Repeating the full analysis requires the private matched records.
+
+## CO₂RR Data Processor (Windows V1.0.2)
+
+An offline scientific desktop application for processing GC and quantitative proton NMR data from ambient- and high-pressure CO₂ electroreduction. It calculates product-specific Faradaic efficiencies, checks missing or non-detected values, estimates gas density using temperature and pressure, and exports results to Excel, CSV and PNG.
+
+I defined the experimental requirements and reviewed the scientific logic and interface; ChatGPT and Codex assisted with design, development and testing. Functional validation with synthetic datasets is complete (63 automated tests passed); real-sample validation is a next step. The source code, installer and research data are not publicly released.
+
+[Project introduction](https://augustusji.github.io/#co2rr-app) · [中文介绍](https://augustusji.github.io/zh/#co2rr-app)
