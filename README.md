@@ -20,6 +20,8 @@ The public verifier rebuilds the summary and corrected Figure 12 from four aggre
 
 An offline scientific desktop application for processing GC and quantitative proton NMR data from ambient- and high-pressure CO₂ electroreduction. It calculates product-specific Faradaic efficiencies, checks missing or non-detected values, estimates gas density using temperature and pressure, and exports results to Excel, CSV and PNG.
 
-I defined the experimental requirements and reviewed the scientific logic and interface; ChatGPT and Codex assisted with design, development and testing. Functional validation with synthetic datasets is complete (63 automated tests passed); real-sample validation is a next step. The source code, installer and research data are not publicly released.
+I defined the experimental requirements and reviewed the scientific logic and interface; ChatGPT and Codex assisted with design, development and testing. Functional validation with synthetic datasets is complete (63 automated tests passed); real-sample validation is a next step. The Windows x64 portable binary is available to download; application source code and research data remain private. Extract the entire archive before running `CO2RR/CO2RR.exe` (tested on Windows 11 x64). The executable is unsigned.
+
+**[Download Windows x64 portable ZIP (38 MB)](https://github.com/Augustusji/Augustusji/releases/download/co2rr-v1.0.2/CO2RR-Windows-x64.zip)** · [Release notes and SHA-256](https://github.com/Augustusji/Augustusji/releases/tag/co2rr-v1.0.2)
 
 [Project introduction](https://augustusji.github.io/#co2rr-app) · [中文介绍](https://augustusji.github.io/zh/#co2rr-app)
