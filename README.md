@@ -25,3 +25,12 @@ I defined the experimental requirements and reviewed the scientific logic and in
 **[Download Windows x64 portable ZIP (38 MB)](https://github.com/Augustusji/Augustusji/releases/download/co2rr-v1.0.2/CO2RR-Windows-x64.zip)** · [Release notes and SHA-256](https://github.com/Augustusji/Augustusji/releases/tag/co2rr-v1.0.2)
 
 [Project introduction](https://augustusji.github.io/#co2rr-app) · [中文介绍](https://augustusji.github.io/zh/#co2rr-app)
+
+
+## HiddenWings · Open research archive / 开放研究记录库
+
+I founded and manage HiddenWings, an open-access archive for null results, unsuccessful replication attempts and methods that did not work. Readers can browse by discipline or month, search in Chinese or English and download published versions without an account.
+
+我创办并管理 HiddenWings，希望让阴性结果、未达预期的复现结果和未奏效的方法也有公开记录。读者可按学科或月份浏览，用中文或英文检索，无需登录即可下载公开版本。
+
+[Website](https://hidden-wings.github.io/en/) · [中文官网](https://hidden-wings.github.io/) · [GitHub 主站仓库 / Source](https://github.com/hidden-wings/hidden-wings.github.io)
